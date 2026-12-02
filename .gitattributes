@@ -1,0 +1,3 @@
+# Preserve original FEC test files byte-for-byte
+tests/fixtures/*.txt -text -diff
+tests/samples/*.txt -text -diff

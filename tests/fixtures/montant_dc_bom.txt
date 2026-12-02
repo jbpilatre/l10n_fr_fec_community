@@ -1,0 +1,3 @@
+﻿JournalCode|JournalLib|EcritureNum|EcritureDate|CompteNum|CompteLib|CompAuxNum|CompAuxLib|PieceRef|PieceDate|EcritureLib|Montant|Sens|EcritureLet|DateLet|ValidDate|Montantdevise|Idevise
+OD|Opérations|001|20261130|606000|Compte|||P1|20261130|Écriture|100,00|D|||20261130||
+OD|Opérations|001|20261130|706100|Compte|||P1|20261130|Écriture|100,00|C|||20261130||
